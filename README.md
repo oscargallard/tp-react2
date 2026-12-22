@@ -1,16 +1,14 @@
-# React + Vite
+# TP React 2
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Aplicación de contacto e información de ubicación de la Universidad Provincial UPATecO, desarrollada con React y Vite.
 
-Currently, two official plugins are available:
+## Desarrollo local
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```bash
+npm ci
+npm run dev
+```
 
-## React Compiler
+## Despliegue en GitHub Pages
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+El workflow de GitHub Actions compila y publica `dist` al hacer push a `main`. En el repositorio, configura **Settings → Pages → Build and deployment → Source** como **GitHub Actions**. La aplicación usa `/tp-react2/` como ruta base para GitHub Pages.
