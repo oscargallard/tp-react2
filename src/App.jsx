@@ -62,8 +62,9 @@ function App() {
           <h2>📩 Envíanos tu consulta</h2>
           <form onSubmit={enviarCorreo}>
             <div className="grupo-input">
-              <label>Nombre completo:</label>
+              <label htmlFor="nombre">Nombre completo:</label>
               <input
+                id="nombre"
                 type="text"
                 placeholder="Ej: Luis Gallardo"
                 value={nombre}
@@ -73,8 +74,9 @@ function App() {
             </div>
 
             <div className="grupo-input">
-              <label>Tu correo electrónico:</label>
+              <label htmlFor="correo">Tu correo electrónico:</label>
               <input
+                id="correo"
                 type="email"
                 placeholder="ejemplo@correo.com"
                 value={correo}
@@ -84,8 +86,9 @@ function App() {
             </div>
 
             <div className="grupo-input">
-              <label>Mensaje:</label>
+              <label htmlFor="mensaje">Mensaje:</label>
               <textarea
+                id="mensaje"
                 placeholder="Escribe tu consulta aquí..."
                 value={mensaje}
                 onChange={(e) => setMensaje(e.target.value)}
